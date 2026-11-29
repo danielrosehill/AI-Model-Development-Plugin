@@ -137,6 +137,11 @@ claude plugins install custom-model-planning@danielrosehill
 Requires `git` and `gh` (for creating planning repos). The `hf` CLI is recommended.
 No Hugging Face token is needed for searching public models.
 
+## Complementary plugins
+
+- [`data-annotation`](https://github.com/danielrosehill/Data-Annotation-Plugin): General-purpose data labelling and annotation: design annotation schemas, set up annotation UIs (Label Studio, private…
+- [`synthetic-data`](https://github.com/danielrosehill/Synthetic-Data-Plugin): General-purpose synthetic data generation: varied LLM-written text (training pairs, eval inputs, personas, records,…
+
 ## License
 
 MIT
