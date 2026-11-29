@@ -102,7 +102,7 @@ The plugin degrades gracefully without these and uses the `hf` CLI or REST API d
 - **Official Hugging Face skills** (`/plugin marketplace add huggingface/skills`):
   `hf-cli`, `huggingface-papers`, `huggingface-datasets`, `hf-mem`, and the trainer
   skills for the build phase.
-- **Same marketplace:** `data-annotation`, `synthetic-data`, `data-wrangler`,
+- **Same marketplace:** `data-annotation`, `synthetic-data`, `data-utils`,
   `ai-eval`, and `ai-model-research` (for choosing a hosted LLM when the verdict
   is "prompt an LLM").
 
