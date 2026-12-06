@@ -26,7 +26,7 @@ Skill names as of 2026-10-15:
 
 | Need | Plugin |
 | --- | --- |
-| Designing a label schema and annotating data | `data-annotation` |
+| Designing a label schema and annotating data | this plugin's own annotation skills (`design-schema`, `new-annotation-job`) |
 | Generating synthetic training data | `synthetic-data` |
 | Cleaning and packaging datasets, pushing to the Hub | `data-utils` |
 | Building and running eval suites | `ai-eval` |

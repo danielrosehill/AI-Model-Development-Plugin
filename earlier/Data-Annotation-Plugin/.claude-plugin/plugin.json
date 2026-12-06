@@ -1,0 +1,27 @@
+{
+  "name": "data-annotation",
+  "version": "2.2.0",
+  "description": "General-purpose data labelling and annotation: design annotation schemas, set up annotation UIs (Label Studio, private Hugging Face Spaces), set up individual jobs, run human, model or voice annotation, and pull results back. Private settings live in a user overlay.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/Data-Annotation-Plugin",
+  "license": "MIT",
+  "keywords": [
+    "annotation",
+    "blind-grading",
+    "data-prep",
+    "datasets",
+    "gemini",
+    "gradio",
+    "huggingface",
+    "human-review",
+    "label-studio",
+    "labelling",
+    "overlay",
+    "pii",
+    "spaces",
+    "spoken-annotation"
+  ]
+}

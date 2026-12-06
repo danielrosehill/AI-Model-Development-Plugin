@@ -31,7 +31,7 @@ Read `delegation.md`.
    dataset is correctly labelled.
 3. **Choose sources** and say how each will be used. Options:
    - existing labelled set
-   - user data labelled by hand (`data-annotation`)
+   - user data labelled by hand (this plugin's annotation skills: `design-schema`, `new-annotation-job`)
    - LLM-labelled user data (distillation)
    - synthetic generation (`synthetic-data`)
    - weak labels from the rung-0 rules
