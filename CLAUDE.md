@@ -1,7 +1,7 @@
-# Claude-Custom-Model-Planning-Plugin
+# AI-Model-Development-Plugin
 
 Public Claude Code plugin `ai-model-development` (renamed from `custom-model-planning` on 2026-12-06; the GitHub
-repo keeps its old name): model planning, data annotation, training recipes and runs. The former
+repo was renamed from Claude-Custom-Model-Planning-Plugin to AI-Model-Development-Plugin): model planning, data annotation, training recipes and runs. The former
 `data-annotation` plugin (Data-Annotation-Plugin) was folded in on 2026-12-06; its originals are in
 `earlier/Data-Annotation-Plugin/`.
 

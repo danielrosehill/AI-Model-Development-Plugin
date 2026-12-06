@@ -56,7 +56,7 @@ Read `workspace-layout.md`. It defines the layout, `project.json` and the hub re
 6. **Scaffold** only what has content now:
    - `README.md`: one-paragraph purpose, `Status: planning, <date>`, a
      read-in-this-order table listing only files that exist, and a line saying this
-     repo was started with the `custom-model-planning` plugin. For a public
+     repo was started with the `ai-model-development` plugin. For a public
      release, add a **Fit and adaptation** section: whose use case the model and
      data were built around (languages, domain, a single speaker or user), how
      that limits its usefulness to others, and how to adapt it (swap or extend
